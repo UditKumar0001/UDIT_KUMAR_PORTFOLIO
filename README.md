@@ -2,6 +2,8 @@
 
 Personal cinematic portfolio built with **Next.js 16**, **GSAP**, **Three.js**, and **CSS Modules**.
 
+**Live:** [uditkumarportfolio.vercel.app](https://uditkumarportfolio.vercel.app/)
+
 I am a B.Tech Computer Science & AI student at **JECRC Foundation, Jaipur** (9.39 CGPA in 1st Year · 9.41 in 2nd Sem) focused on building scalable, resilient, and explainable full-stack and multi-agent AI systems.
 
 - **GitHub:** [github.com/UditKumar0001](https://github.com/UditKumar0001)
@@ -97,7 +99,7 @@ npm run lint    # Run ESLint
 
 ## Deployment
 
-Before deploying to [Vercel](https://vercel.com), update `SITE_URL` in `lib/siteConfig.js` to match your live domain so Open Graph metadata, canonical URLs, `robots.txt`, and `sitemap.xml` point to the right URL.
+Deployed on [Vercel](https://vercel.com) at [uditkumarportfolio.vercel.app](https://uditkumarportfolio.vercel.app/). `SITE_URL` is configured in `lib/siteConfig.js` for Open Graph metadata, canonical URLs, `robots.txt`, and `sitemap.xml`.
 
 ## Attribution
 
