@@ -1,0 +1,22 @@
+{
+  "site": {
+    "tagline": "Portfolio 2026"
+  },
+  "hero": {
+    "taglineHighlight": "multi-agent AI",
+    "freelanceNote": "Open to internships & collaborations.",
+    "availableLabel": "Open to internships & collaborations",
+    "pills": ["Multi-Agent AI", "Full-Stack Dev", "System Design", "ML Engineer"],
+    "specialistStat": { "value": "AI + Full Stack", "label": "Focus" }
+  },
+  "interstitial": {
+    "availabilityLabel": "Availability",
+    "basedInLabel": "Based in",
+    "statLabels": ["1st Year\nCGPA", "Featured\nprojects", "AAYU 2026\nrank"]
+  },
+  "footer": {
+    "eyebrow": "Open to internships & collaborations",
+    "ctaLines": ["Building resilient", "AI systems", "engineered to"],
+    "ctaAccent": "scale."
+  }
+}

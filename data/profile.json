@@ -1,0 +1,157 @@
+{
+  "name": {
+    "first": "Udit",
+    "last": "Kumar",
+    "full": "Udit Kumar"
+  },
+  "email": "udit54638@gmail.com",
+  "phone": "+91 6202174339",
+  "tagline": "Engineering scalable, resilient multi-agent AI & full-stack systems.",
+  "description": "B.Tech CS & AI student building full-stack platforms and multi-agent AI systems focused on scalability, resilience, and explainable AI.",
+  "roles": {
+    "short": "Full-Stack & AI Developer",
+    "detailed": "Full-Stack Developer · Multi-Agent AI · System Design"
+  },
+  "location": {
+    "based": "Jaipur, India",
+    "availability": "Worldwide"
+  },
+  "available": true,
+  "bio": "B.Tech Computer Science & AI student at JECRC Foundation, Jaipur (9.39 CGPA in 1st Year, 9.41 in 2nd Sem) building full-stack platforms and multi-agent AI systems with a focus on scalability, resilience, and explainable AI. Experienced across React 19, Next.js, Node.js, Express 5, PostgreSQL, Google Gemini API, AWS S3 / Cloudflare R2, and Python ML pipelines — from DSCR credit underwriting and zero-trust RBAC architectures to live hackathon evaluation engines. 1st Rank at AAYU 2026 and 3rd Place at IIT Jodhpur Navothon.",
+  "stats": [
+    { "value": "9.39", "label": "1st Year CGPA" },
+    { "value": "3",    "label": "Featured Projects" },
+    { "value": "#1",   "label": "AAYU 2026 Rank" }
+  ],
+  "skills": [
+    "Multi-Agent AI",
+    "Full-Stack Dev",
+    "System Design",
+    "Next.js & React",
+    "Node.js & Express",
+    "PostgreSQL",
+    "Google Gemini API",
+    "AWS S3 / R2",
+    "Python & ML",
+    "TypeScript",
+    "RBAC & Zero-Trust",
+    "GSAP & Tailwind"
+  ],
+  "education": [
+    {
+      "id": 1,
+      "role": "Secondary School (Class X)",
+      "company": "Vincent Public School",
+      "companyShort": "VPS RAMGARH",
+      "type": "82.8%",
+      "location": "Ramgarh",
+      "period": "2022",
+      "periodEnd": "",
+      "bullets": [
+        "Completed Secondary School (Class X) with 82.8%.",
+        "Built a strong academic foundation leading into senior secondary science and engineering."
+      ],
+      "desc": "Secondary School (Class X) at Vincent Public School, Ramgarh — 82.8%.",
+      "tech": ["Class X", "82.8%", "Ramgarh"]
+    },
+    {
+      "id": 2,
+      "role": "Senior Secondary (Class XII)",
+      "company": "Shradhanand Bal Mandir",
+      "companyShort": "SBM RANCHI",
+      "type": "78.6%",
+      "location": "Ranchi",
+      "period": "2024",
+      "periodEnd": "",
+      "bullets": [
+        "Completed Senior Secondary (Class XII) with 78.6%.",
+        "Prepared for undergraduate studies in Computer Science and Artificial Intelligence."
+      ],
+      "desc": "Senior Secondary (Class XII) at Shradhanand Bal Mandir, Ranchi — 78.6%.",
+      "tech": ["Class XII", "78.6%", "Ranchi"]
+    },
+    {
+      "id": 3,
+      "role": "B.Tech, Computer Science & AI",
+      "company": "JECRC Foundation",
+      "companyShort": "JECRC JAIPUR",
+      "type": "CGPA 9.39",
+      "location": "Jaipur, India",
+      "period": "2025",
+      "periodEnd": "2029",
+      "bullets": [
+        "9.39 CGPA in 1st Year; 9.41 score in 2nd Semester.",
+        "Focused on full-stack development, multi-agent AI systems, machine learning, and resilient system design.",
+        "Languages: English, Hindi."
+      ],
+      "desc": "B.Tech in Computer Science & Artificial Intelligence at JECRC Foundation, Jaipur (2025–2029). 9.39 CGPA in 1st Year and 9.41 in 2nd Sem.",
+      "tech": ["1st Yr: 9.39", "2nd Sem: 9.41", "CS & AI", "English", "Hindi"]
+    }
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "title": "VERDIKA",
+      "subtitle": "Multi-Agent AI Credit Underwriting & Venture Funding Platform",
+      "type": "Deployed · AI Platform",
+      "link": "https://verdika.vercel.app/",
+      "github": "https://github.com/UditKumar0001/VERDIKA",
+      "image": "/assets/project-verdika.png",
+      "tech": ["React 19", "Vite 8", "Node.js", "Express 5", "PostgreSQL", "Gemini 2.5 Flash", "AWS S3 / R2", "Razorpay FAV", "PDFKit"],
+      "desc": "Dual 5-agent AI pipelines for SME DSCR credit underwriting with 14-day spike fraud detection and multilingual Student Venture audits into English NBFC reports. Features zero-dependency SigV4 presigned media uploads (up to 45 MB), async semaphore queue (maxConcurrent = 4), TTLCache/LRU, Circuit Breaker with failover, reverse-proxy rate limiters, multi-tenant RBAC, SHA-256 hashing, email 2FA, and a 12/12 passing eval suite."
+    },
+    {
+      "id": 2,
+      "title": "ARYA-CODEVERSE",
+      "subtitle": "AI Hackathon Evaluation Engine (JuryX · Team Project)",
+      "type": "Deployed · Team Project",
+      "link": "https://juryx-two.vercel.app/",
+      "github": "https://github.com/techstack-ujjwal/ARYA-CODEVERSE",
+      "image": "/assets/project-juryx.png",
+      "tech": ["Next.js", "Tailwind CSS", "Git", "GitHub"],
+      "desc": "Built the Next.js frontend for a multi-agent AI hackathon evaluation pipeline used by judges and admins — including judge dashboard, scoring screens, admin assignment and API health pages, leaderboard, auth flows, and feedback views. Owned the team's Git workflow: branching, pull-request reviews, merges, and deployment setup."
+    },
+    {
+      "id": 3,
+      "title": "Heart Disease Prediction",
+      "subtitle": "End-to-End Cardiovascular Risk ML Pipeline",
+      "type": "Machine Learning",
+      "github": "https://github.com/UditKumar0001/ML/blob/main/Heart_Project.ipynb",
+      "image": "/assets/project-heart-disease.png",
+      "tech": ["Python", "Scikit-learn", "Pandas", "NumPy", "Streamlit"],
+      "desc": "End-to-end machine-learning pipeline predicting cardiovascular disease risk from 11 clinical inputs (age, chest pain type, cholesterol, resting ECG, max heart rate, ST slope). Uses One-Hot Encoding, StandardScaler, and training-column alignment to avoid train-serve skew, achieving 98% accuracy with Logistic Regression and a Streamlit app outputting High/Low Risk probabilities."
+    }
+  ],
+  "achievements": [
+    {
+      "id": 1,
+      "title": "AAYU 2026 — 1st Rank",
+      "platform": "Achievement",
+      "year": "2026",
+      "ctaLabel": "Certificate",
+      "link": "https://drive.google.com/file/d/1SYWWnCzt1R-VMbtgiznDGmjhOfGf9oLW/view?usp=sharing",
+      "desc": "Secured 1st Rank at AAYU 2026, organised by MRU, Govt. of India."
+    },
+    {
+      "id": 2,
+      "title": "IIT Jodhpur Navothon — 3rd Place",
+      "platform": "Achievement",
+      "year": "3rd Place",
+      "ctaLabel": "Certificate",
+      "link": "https://drive.google.com/file/d/1T_9r5ZF8Z-U4D9FnQ9yicR6Fx-2WBd_H/view?usp=sharing",
+      "desc": "Secured 3rd Place at IIT Jodhpur Navothon."
+    },
+    {
+      "id": 3,
+      "title": "Marvel Cart Club — Management Team",
+      "platform": "Clubs & Activities",
+      "year": "Sep 2025 – Oct 2026",
+      "desc": "Organised Clash of Coders 3.0 with 160 teams participating, and managed club events."
+    }
+  ],
+  "socials": [
+    { "label": "GitHub",    "href": "https://github.com/UditKumar0001" },
+    { "label": "LinkedIn",  "href": "https://www.linkedin.com/in/udit-kumar-5339213b6/" },
+    { "label": "Instagram", "href": "https://www.instagram.com/uditshah02/?hl=en" }
+  ]
+}
