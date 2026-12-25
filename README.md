@@ -101,4 +101,8 @@ npm run lint    # Run ESLint
 
 Deployed on [Vercel](https://vercel.com) at [uditkumarportfolio.vercel.app](https://uditkumarportfolio.vercel.app/). `SITE_URL` is configured in `lib/siteConfig.js` for Open Graph metadata, canonical URLs, `robots.txt`, and `sitemap.xml`.
 
+## License
+
+Licensed under the MIT License. Adapted from the open-source [cinematic-portfolio](https://github.com/VaibhavKhushalani/cinematic-portfolio) template.
+
 
