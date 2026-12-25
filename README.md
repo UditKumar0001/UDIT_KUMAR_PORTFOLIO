@@ -4,7 +4,7 @@ Personal cinematic portfolio built with **Next.js 16**, **GSAP**, **Three.js**, 
 
 **Live:** [uditkumarportfolio.vercel.app](https://uditkumarportfolio.vercel.app/)
 
-I am a B.Tech Computer Science & AI student at **JECRC Foundation, Jaipur** (9.39 CGPA in 1st Year · 9.41 in 2nd Sem) focused on building scalable, resilient, and explainable full-stack and multi-agent AI systems.
+I am a B.Tech Computer Science & AI student at **JECRC Foundation, Jaipur** (9.39 CGPA in 1st Year) focused on building scalable, resilient, and explainable full-stack and multi-agent AI systems.
 
 - **GitHub:** [github.com/UditKumar0001](https://github.com/UditKumar0001)
 - **LinkedIn:** [linkedin.com/in/udit-kumar-5339213b6](https://www.linkedin.com/in/udit-kumar-5339213b6/)
@@ -22,7 +22,7 @@ I am a B.Tech Computer Science & AI student at **JECRC Foundation, Jaipur** (9.3
 
 ## Education & Achievements
 
-- **B.Tech, Computer Science & AI** — JECRC Foundation, Jaipur (`2025 – 2029`) · 9.39 CGPA (1st Year), 9.41 (2nd Sem)
+- **B.Tech, Computer Science & AI** — JECRC Foundation, Jaipur (`2025 – 2029`) · 9.39 CGPA (1st Year)
 - **Senior Secondary (Class XII)** — Shradhanand Bal Mandir, Ranchi (`2024`) · 78.6%
 - **Secondary School (Class X)** — Vincent Public School, Ramgarh (`2022`) · 82.8%
 - **AAYU 2026:** 1st Rank (organised by MRU, Govt. of India) · [Certificate](https://drive.google.com/file/d/1SYWWnCzt1R-VMbtgiznDGmjhOfGf9oLW/view?usp=sharing)
@@ -101,6 +101,4 @@ npm run lint    # Run ESLint
 
 Deployed on [Vercel](https://vercel.com) at [uditkumarportfolio.vercel.app](https://uditkumarportfolio.vercel.app/). `SITE_URL` is configured in `lib/siteConfig.js` for Open Graph metadata, canonical URLs, `robots.txt`, and `sitemap.xml`.
 
-## Attribution
 
-Adapted from the open-source [cinematic-portfolio](https://github.com/VaibhavKhushalani/cinematic-portfolio) MIT template.
