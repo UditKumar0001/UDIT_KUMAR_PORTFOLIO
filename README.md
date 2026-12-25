@@ -10,7 +10,6 @@ I am a B.Tech Computer Science & AI student at **JECRC Foundation, Jaipur** (9.3
 - **LinkedIn:** [linkedin.com/in/udit-kumar-5339213b6](https://www.linkedin.com/in/udit-kumar-5339213b6/)
 - **Instagram:** [instagram.com/uditshah02](https://www.instagram.com/uditshah02/?hl=en)
 - **Email:** [udit54638@gmail.com](mailto:udit54638@gmail.com)
-- **Phone:** +91 6202174339
 
 ## Featured Projects
 
